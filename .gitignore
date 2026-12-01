@@ -1,0 +1,4 @@
+# Estado de UI de Obsidian: cambia en cada sesión y no aporta valor versionado.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
