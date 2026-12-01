@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "2a1a932157b615ec",
+    "type": "split",
+    "children": [
+      {
+        "id": "23b08dfe48e5cafe",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6b993f27c6a92661",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c72975117f4867de",
+    "type": "split",
+    "children": [
+      {
+        "id": "e9d9b72c561c3c27",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "30862a9659c92dc3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "ae32bf70a871061a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "c3115ce380176f76",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2d1f8d34443a260a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8f9a0ae7ef21809",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cfb5f9ae539241a1",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "9e1a161d4a41e774",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "1238933f49b66fda",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "f970de877d321fcf",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "bea4d1c2ad270004",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "6b993f27c6a92661",
+  "lastOpenFiles": [
+    "Bienvenido.md",
+    "Bienvenido.md.tmp.14605.64d9ac5df3c7",
+    "06_Logs/log.md",
+    "06_Logs/log.md.tmp.14605.bf0b204ac3c1",
+    "06_Logs",
+    "05_Queries_and_Syntheses/IDX-Queries.md",
+    "05_Queries_and_Syntheses/IDX-Queries.md.tmp.14605.4f682aa8cdd4",
+    "05_Queries_and_Syntheses",
+    "04_Business_Rules/IDX-Business_Rules.md",
+    "04_Business_Rules/IDX-Business_Rules.md.tmp.14605.c1828bd464cc",
+    "04_Business_Rules",
+    "03_Modules/IDX-Modules.md",
+    "03_Modules/IDX-Modules.md.tmp.14605.a6d4735d2d2b",
+    "03_Modules",
+    "02_Architecture/IDX-Architecture.md",
+    "02_Architecture/IDX-Architecture.md.tmp.14605.fc868fdd2cf7",
+    "01_Index/MOC_Mapa_de_Contenido.md",
+    "01_Index/index.md",
+    "00_Schema/plantillas/PLANTILLA-indice.md",
+    "00_Schema/plantillas/PLANTILLA-sintesis.md",
+    "00_Schema/plantillas/PLANTILLA-arquitectura.md",
+    "00_Schema/plantillas/PLANTILLA-flujo.md",
+    "00_Schema/plantillas/PLANTILLA-entidad.md",
+    "00_Schema/plantillas/PLANTILLA-regla.md",
+    "00_Schema/plantillas/PLANTILLA-modulo.md",
+    "00_Schema/LLM_WIKI_SCHEMA.md"
+  ]
+}
