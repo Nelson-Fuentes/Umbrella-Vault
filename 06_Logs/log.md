@@ -28,3 +28,9 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 - Notas con `revisado: false`: editadas directamente. Ninguna nota `revisado: true` del módulo se tocó.
 - Hallazgos (pendientes, registrados en MOD-gestion_proyectos): FR-018 (renombrado se muestra disponible), FR-019 (barra lateral descarga todas las páginas), configuración simulada (no escribe en GitHub), uso de `viewerCanUpdate` como permiso de administración sin validar, T053 sin completar, HomeScreen inalcanzable (la ruta `/` redirige siempre a `/projects`) con 2 pruebas golden fallando, y submódulos de código sin nota propia.
 - Sin cambios en `IDX-Modules`, `IDX-Architecture` ni `MOC_Mapa_de_Contenido`: no hubo módulo nuevo, ni nueva carpeta, ni cambio de dependencias entre módulos.
+
+## [2026-12-02] update | Retirada de HomeScreen en Umbrella-Desktop
+- Se retiró la pantalla `HomeScreen` de `Umbrella-Desktop`. La ruta `/` redirige a `/projects`, que pasa a ser la única pantalla del workspace.
+- Se añadieron goldens nuevas de `/projects` (`projects_screen_empty.png`, `projects_screen_projects.png`) y se eliminaron las de `HomeScreen`.
+- Actualizado [[MOD-gestion_proyectos]]: el hallazgo de `HomeScreen` sale de las discrepancias abiertas y la retirada queda reflejada en la sección de submódulos.
+- Notas con `revisado: false`: editadas directamente.

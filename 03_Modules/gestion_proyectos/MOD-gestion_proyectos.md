@@ -30,6 +30,7 @@ Hoy el módulo también gestiona qué GitHub Projects del usuario están "agrega
 Sin notas de submódulo todavía. El código del workspace vive en:
 - `Umbrella-Core/src/modules/workspace`: casos de uso, contratos, adapter de GitHub (GraphQL ProjectsV2) y registro SQLite.
 - `Umbrella-Desktop/lib/modules/workspace`: pantalla de proyectos, tarjetas y diálogos de agregar, crear y quitar.
+- `Umbrella-Desktop`: la pantalla de inicio `HomeScreen` se retiró. La ruta `/` redirige a `/projects`, que es la única pantalla del workspace, y tiene goldens nuevas (`projects_screen_empty.png`, `projects_screen_projects.png`).
 
 ## Reglas y entidades
 Ver [[IDX-Business_Rules-gestion_proyectos]]. Las reglas nuevas de la spec 002 son RN-004 a RN-011; RN-003 se corrigió por el registro local.
@@ -45,5 +46,4 @@ Hallazgos de la spec 002 que la implementación no cumple o que quedan sin valid
 - **Configuración simulada**: la configuración de la metodología en GitHub no se aplica. Ver [[RN-gestion_proyectos-011-configuracion-umbrella-simulada]].
 - **Permiso de administración**: el listado usa `viewerCanUpdate` como aproximación. Ver [[RN-gestion_proyectos-004-candidatos-con-permiso-de-administracion]].
 - **T053 (validación manual)**: la guía de validación de `quickstart.md` para las 4 historias de usuario y sus edge cases no está completa en `tasks.md`.
-- **HomeScreen**: `home_screen.dart` queda inalcanzable. La ruta `/` existe en `Umbrella-Desktop/lib/app/router.dart`, pero su `redirect` siempre devuelve `/projects` (`?? '/projects'`), así que nunca renderiza la pantalla. Sus 2 pruebas golden fallan.
 - **Submódulos**: no hay notas `MOD-gestion_proyectos-<submodulo>` para `Umbrella-Core` ni `Umbrella-Desktop`. Pendiente decidir si se crean.
