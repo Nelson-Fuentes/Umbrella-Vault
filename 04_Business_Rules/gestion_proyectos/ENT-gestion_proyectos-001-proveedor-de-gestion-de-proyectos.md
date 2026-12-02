@@ -34,6 +34,6 @@ Abstracción (adapter) sobre un sistema externo de gestión de proyectos. Traduc
 - Ningún módulo de negocio de la metodología accede a un proveedor fuera de esta entidad.
 
 ## Proveedores conocidos
-- `github_projects` — **Activo**. Proveedor por defecto ([[RN-gestion_proyectos-002-github-projects-proveedor-por-defecto]]).
+- `github_projects` — **Activo**. Proveedor por defecto ([[RN-gestion_proyectos-002-github-projects-proveedor-por-defecto]]). Adapter implementado en `Umbrella-Core/src/modules/workspace/infrastructure/adapters/github_projects_adapter.rs` (GraphQL de ProjectsV2). La configuración de la metodología en GitHub sigue simulada ([[RN-gestion_proyectos-011-configuracion-umbrella-simulada]]).
 - `jira` — Planeado.
 - Sistema propio — Planeado, sin definición técnica aún.
