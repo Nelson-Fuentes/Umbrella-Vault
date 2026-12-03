@@ -13,7 +13,7 @@ depende_de: []
 actualizado: 2026-12-01
 revisado: false
 ---
-
+ 
 # Uso incorrecto del isotipo
 
 ## Condición
