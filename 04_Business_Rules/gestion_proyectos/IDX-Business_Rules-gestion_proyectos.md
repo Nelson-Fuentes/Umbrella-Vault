@@ -2,7 +2,7 @@
 id: IDX-Business_Rules-gestion_proyectos
 tipo: indice
 modulo: gestion_proyectos
-actualizado: 2026-12-02
+actualizado: 2026-12-05
 ---
 
 # Índice — Reglas de negocio: Gestión de proyectos
@@ -24,6 +24,7 @@ actualizado: 2026-12-02
 - [[RN-gestion_proyectos-009-sesion-expirada-y-sin-permisos]] — Un 401 expira la sesión; un 403 es falta de permisos.
 - [[RN-gestion_proyectos-010-proyecto-no-disponible-sin-acciones]] — Un proyecto agregado que GitHub ya no resuelve queda "No disponible" sin acciones.
 - [[RN-gestion_proyectos-011-configuracion-umbrella-simulada]] — La configuración de la metodología en GitHub está simulada; no se escribe nada en GitHub.
+- [[RN-gestion_proyectos-012-tablero-activo]] — Un tablero agregado activo por proyecto Umbrella, guardado en local.
 
 ## Flujos
 - [[FLU-gestion_proyectos-001-ciclo-de-vida-de-un-proyecto]] — Listar, agregar, crear, quitar y reagregar un GitHub Project.

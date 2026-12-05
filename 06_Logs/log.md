@@ -34,3 +34,47 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 - Se añadieron goldens nuevas de `/projects` (`projects_screen_empty.png`, `projects_screen_projects.png`) y se eliminaron las de `HomeScreen`.
 - Actualizado [[MOD-gestion_proyectos]]: el hallazgo de `HomeScreen` sale de las discrepancias abiertas y la retirada queda reflejada en la sección de submódulos.
 - Notas con `revisado: false`: editadas directamente.
+
+## [2026-12-03] ingest | Spec 003 en Umbrella-Core
+- Incorporado [[MOD-project_config]] con su índice [[IDX-Business_Rules-project_config]], dos entidades, cuatro reglas y el flujo de vinculación.
+- Actualizados los índices de módulos y reglas de negocio y el mapa de contenido con el uso de la sesión pública de autenticación.
+- Origen: implementación en `Umbrella-Core/src/modules/project_config/` y artefactos de la especificación 003.
+
+## [2026-12-04] ingest | Navegación a la configuración en Umbrella Desktop
+- Actualizados [[FLU-gestion_proyectos-001-ciclo-de-vida-de-un-proyecto]] y [[FLU-project_config-001-vinculacion-de-repositorios]] con los accesos a configuración y la apertura automática tras agregar o crear.
+
+## [2026-12-04] ingest | Permisos de repositorio y selección de carpeta
+- Actualizados [[MOD-project_config]] y [[FLU-project_config-001-vinculacion-de-repositorios]] con el permiso OAuth `repo` y el selector de carpetas local.
+
+## [2026-12-04] ingest | Guardado explícito y submódulo como Vault
+- Actualizadas [[RN-project_config-002-submodulos-directos]], [[RN-project_config-004-guardado-concurrente]] y [[FLU-project_config-001-vinculacion-de-repositorios]] con el borrador, el guardado global y la selección de Vault desde Submódulos.
+
+## [2026-12-04] ingest | Tableros por proyecto Umbrella activo
+- Actualizadas las entidades [[ENT-gestion_proyectos-003-registro-de-proyectos-agregados]] y [[ENT-project_config-001-proyecto-conocido]] y la regla [[RN-gestion_proyectos-005-registro-interno-define-agregado]].
+- El router sincroniza el identificador activo con Workspace. SQLite migra los registros previos al identificador vacío.
+
+## [2026-12-04] ingest | Confirmación del asistente y selección de repositorios
+- Actualizado [[FLU-project_config-001-vinculacion-de-repositorios]] con el guardado al confirmar el paso 3 y la consulta de propietarios de destino.
+- Actualizado [[ENT-project_config-001-proyecto-conocido]] con la distinción entre «sin configurar» y una lectura fallida.
+
+## [2026-12-05] ingest | Tablero activo y correcciones de la revisión
+- Creadas [[RN-gestion_proyectos-012-tablero-activo]] y [[RN-project_config-005-borrador-de-configuracion]] (separada de [[RN-project_config-004-guardado-concurrente]]).
+- Corregido [[FLU-project_config-001-vinculacion-de-repositorios]] (el sidebar ya no abre la configuración) y agrupado por tipo [[IDX-Business_Rules-project_config]].
+- Actualizados enlaces e índices relacionados.
+- Hallazgo pendiente: [[MOD-project_config]] usa la sesión de autenticación, pero no existe nota de ese módulo que enlazar en `depende_de`.
+
+## [2026-12-05] ingest | Alta con destino y asociación local
+
+- Actualizados [[FLU-project_config-001-vinculacion-de-repositorios]] y [[FLU-gestion_proyectos-001-ciclo-de-vida-de-un-proyecto]] con el asistente de alta y clonado cancelable.
+- Actualizados [[ENT-project_config-001-proyecto-conocido]], [[ENT-gestion_proyectos-003-registro-de-proyectos-agregados]] y [[RN-gestion_proyectos-005-registro-interno-define-agregado]] con la asociación SQLite y la transición de registros históricos.
+- Fuentes: implementación en `Umbrella-Core` y `Umbrella-Desktop`, FR-033 a FR-037 de 003 y FR-005, FR-010 y FR-014 de 002.
+
+## [2026-12-05] ingest | Quitar de Umbrella
+
+- Actualizadas [[ENT-project_config-001-proyecto-conocido]], [[ENT-gestion_proyectos-003-registro-de-proyectos-agregados]], [[RN-gestion_proyectos-006-quitar-solo-registro-local]] y [[FLU-gestion_proyectos-001-ciclo-de-vida-de-un-proyecto]] con la baja local, la selección y la vuelta a pendientes.
+- Fuente: FR-038 de 003 y la implementación de `remove_known_project`.
+
+## [2026-12-05] ingest | Clonado y sincronización del alta
+
+- Actualizado [[FLU-project_config-001-vinculacion-de-repositorios]] con la decisión ante fallos de submódulos, la reutilización de la copia local y el aviso de sincronización.
+- Fuentes: FR-036 y FR-037 de 003, `clone_git_datasource.rs` y `setup_project.rs`.

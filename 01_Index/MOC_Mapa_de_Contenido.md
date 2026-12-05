@@ -6,8 +6,6 @@ actualizado: 2026-12-01
 
 # Mapa de contenido — Módulos y dependencias
 
-El proyecto Umbrella no tiene código fuente todavía (el tipo/stack del proyecto está por definir), salvo la decisión de producto que define el primer módulo. Este diagrama se completa en el primer Ingest, cuando exista código que analizar.
-
 ```mermaid
 graph TD
     GP["MOD-gestion_proyectos<br/>Adaptador SDD Umbrella"]
@@ -15,9 +13,17 @@ graph TD
     JIRA["Jira<br/>(planeado)"]
     OWN["Sistema propio<br/>(planeado)"]
     IV["MOD-identidad_visual<br/>Isotipo, paleta, tipografía"]
+    PC["MOD-project_config<br/>Configuración del proyecto"]
+    AUTH["API pública de autenticación"]
+    REST["GitHub REST"]
+    SQLITE["Registro local SQLite"]
 
     GP -->|proveedor activo| GHP
     GP -.->|futuro| JIRA
     GP -.->|futuro| OWN
     IV -.->|transversal, sin dependencia de código| GP
+    PC -->|sesión pública| AUTH
+    PC -->|repositorios y configuración compartida| REST
+    PC -->|alta del repositorio y asociación| SQLITE
+    GP -->|consulta de asociaciones| SQLITE
 ```

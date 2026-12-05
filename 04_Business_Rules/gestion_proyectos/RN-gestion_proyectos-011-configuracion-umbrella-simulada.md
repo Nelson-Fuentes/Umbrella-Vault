@@ -23,10 +23,10 @@ revisado: false
 El usuario agrega o crea un GitHub Project, y la metodología debería aplicar su configuración (estados posteriores a Backlog, campos Estimate e Impact Score, iteración, prioridades P0 a P3 y etiquetas base).
 
 ## Resultado
-Hoy la configuración es una lista fija simulada (`mock_checklist`). `read_configuration` no lee el tablero y `apply_configuration` no escribe nada en GitHub. Al agregar o crear, Umbrella marca el proyecto como agregado sin modificar sus campos ni sus etiquetas. Lo que el checklist muestra como "Ya presente" o "Se aplicará ahora" no refleja el estado real del tablero.
+Actualización 2026-12-05: se eliminó la configuración simulada y su checklist. Agregar verifica el tablero y los permisos, muestra un resumen y, tras confirmar, solo guarda el registro local; no modifica campos ni etiquetas en GitHub. Crear sí crea el tablero en GitHub y lo registra. Las fuentes `mock_checklist`, `read_configuration` y `apply_configuration` ya no existen.
 
 ## Excepciones
-- Ninguna en el código actual. La spec 002 (FR-005, FR-014, FR-021) pide la aplicación real. Esta regla se corrige cuando se implemente la configuración real.
+- La aplicación de la configuración Umbrella en GitHub no está implementada.
 
 ## Dónde se aplica
 - Agregar un proyecto pendiente.
