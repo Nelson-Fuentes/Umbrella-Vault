@@ -94,3 +94,7 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 ## [2026-12-05] ingest | Ejecución en terminal y compactación con adjuntos
 
 - Actualizadas [[RN-terminal-001-pegado]] (pegar y ejecutar) y [[FLU-agent_chat-001-continuidad]] (adjuntos al compactar y entrega del historial).
+
+## [2026-12-06] ingest | Conservación de sesiones nuevas de chat
+
+- Actualizada [[FLU-agent_chat-001-continuidad]] con la hora de gracia para las sesiones vacías y su visibilidad en el historial. Fuente `sessions.rs`.
