@@ -17,6 +17,10 @@ graph TD
     AUTH["API pública de autenticación"]
     REST["GitHub REST"]
     SQLITE["Registro local SQLite"]
+    CHAT["MOD-agent_chat<br/>Chat con agentes instalados"]
+    TERM["MOD-terminal<br/>Terminal interactiva"]
+    CLIS["CLIs oficiales"]
+    PTY["PTY del sistema"]
 
     GP -->|proveedor activo| GHP
     GP -.->|futuro| JIRA
@@ -26,4 +30,7 @@ graph TD
     PC -->|repositorios y configuración compartida| REST
     PC -->|alta del repositorio y asociación| SQLITE
     GP -->|consulta de asociaciones| SQLITE
+    CHAT -->|turnos y lectura de uso| CLIS
+    CHAT -->|historial local| SQLITE
+    TERM -->|pestaña interactiva| PTY
 ```

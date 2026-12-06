@@ -20,6 +20,8 @@ revisado: false
 
 «Agregados» muestra los mismos proyectos del selector «Proyecto activo». El botón «+» de un GitHub Project pendiente y «Crear proyecto nuevo» abren este asistente con el identificador de GitHub. «Agregar proyecto» en el sidebar abre el asistente sin identificador.
 
+Abrir un proyecto ya agregado lleva a «Vista general». El acceso «Configurar» de su tarjeta abre directamente la configuración.
+
 Seleccionar un repositorio existente requiere permisos de administración. Crear o publicar usa visibilidad privada por defecto. En una publicación local, el vínculo se registra tras subir el historial. Sustituir un vínculo desde la configuración requiere confirmación.
 
 Al vincular un repositorio local, se puede escribir la ruta o usar «Buscar carpeta» para seleccionarla. Umbrella inspecciona la ruta al continuar.

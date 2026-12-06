@@ -78,3 +78,19 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 
 - Actualizado [[FLU-project_config-001-vinculacion-de-repositorios]] con la decisión ante fallos de submódulos, la reutilización de la copia local y el aviso de sincronización.
 - Fuentes: FR-036 y FR-037 de 003, `clone_git_datasource.rs` y `setup_project.rs`.
+
+## [2026-12-05] ingest | Chat con agentes y terminal por proyecto
+
+- Creados [[MOD-agent_chat]] y su índice con notas sobre continuidad, resolución de skills y adjuntos locales.
+- Creados [[MOD-terminal]] y [[RN-terminal-001-pegado]] con las condiciones de transferencia de comandos y la salida adjunta al borrador.
+- Actualizada [[FLU-project_config-001-vinculacion-de-repositorios]] con la entrada a Vista general y el acceso directo de configuración.
+- Actualizados los índices de módulos y reglas y el mapa de contenido.
+- Pendientes las comprobaciones reales de T001 y T003 y la aceptación integral de T050. Las pruebas automatizadas del chat usan simulaciones o flujos grabados.
+
+## [2026-12-05] lint | Notas del chat y la terminal
+
+- Comprobados los ocho archivos nuevos. Sus enlaces internos resuelven, las rutas de código citadas existen y cada archivo figura en la cascada de índices.
+
+## [2026-12-05] ingest | Ejecución en terminal y compactación con adjuntos
+
+- Actualizadas [[RN-terminal-001-pegado]] (pegar y ejecutar) y [[FLU-agent_chat-001-continuidad]] (adjuntos al compactar y entrega del historial).
