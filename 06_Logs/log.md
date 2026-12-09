@@ -155,3 +155,7 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 
 - Actualizado [[FLU-knowledge_vault-009-inicializar-vault]] con las condiciones de inicialización y reversión del submódulo.
 - Actualizado [[ENT-project_config-001-proyecto-conocido]] con la recuperación de títulos en segundo plano.
+
+## [2026-12-09] ingest | Finalización y borrado de sesiones del chat
+
+- Actualizado [[FLU-agent_chat-001]] con el aviso de errores en segundo plano y el orden de detención, borrado y reapertura de sesiones en Desktop.
