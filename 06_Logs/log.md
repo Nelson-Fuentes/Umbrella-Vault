@@ -150,3 +150,8 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 
 - Actualizados [[FLU-knowledge_vault-003-reconocer-estructura]] y [[FLU-knowledge_vault-008-guardar-en-git]] con la selección de reglas y las condiciones de guardado en Git.
 - Actualizado [[FLU-agent_chat-002]] con la frecuencia de refresco y la numeración de las líneas en comparaciones por tramos.
+
+## [2026-12-09] ingest | Inicialización del Vault y títulos del registro local
+
+- Actualizado [[FLU-knowledge_vault-009-inicializar-vault]] con las condiciones de inicialización y reversión del submódulo.
+- Actualizado [[ENT-project_config-001-proyecto-conocido]] con la recuperación de títulos en segundo plano.
