@@ -98,3 +98,55 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 ## [2026-12-06] ingest | Conservación de sesiones nuevas de chat
 
 - Actualizada [[FLU-agent_chat-001-continuidad]] con la hora de gracia para las sesiones vacías y su visibilidad en el historial. Fuente `sessions.rs`.
+
+## [2026-12-06] ingest | Vinculación de un Vault existente
+
+- Creados [[MOD-knowledge_vault]], su índice y [[FLU-knowledge_vault-001-vincular-submodulo]].
+- Actualizados el mapa de contenido y [[ENT-project_config-002-configuracion-del-proyecto]] con el bloque opcional `vault`.
+
+## [2026-12-06] ingest | Vault en el repositorio de especificaciones
+
+- Creado [[FLU-knowledge_vault-002-vincular-mismo-repositorio]] con la selección de carpeta y el filtro para la alimentación.
+- Actualizados [[MOD-knowledge_vault]] y [[IDX-Business_Rules-knowledge_vault]] con la segunda modalidad de vinculación.
+
+## [2026-12-06] ingest | Reconocimiento de un Vault existente
+
+- Creado [[FLU-knowledge_vault-003-reconocer-estructura]] y enlazado desde el módulo, su índice y el flujo de vinculación como submódulo.
+
+## [2026-12-07] ingest | Aprobación de reglas de estructura del Vault
+
+- Creado [[FLU-knowledge_vault-004-aprobar-reglas]] y enlazado desde el módulo, el índice y el reconocimiento de estructura.
+
+## [2026-12-07] ingest | Mezcla de reglas de los agentes
+
+- Creado [[FLU-knowledge_vault-005-mezclar-reglas-de-agentes]] y enlazado desde el módulo y su índice.
+
+## [2026-12-07] ingest | Alimentación y aprobación masiva del Vault
+
+- Añadidos [[FLU-knowledge_vault-006-alimentar]], [[FLU-knowledge_vault-007-aprobar-notas]] y [[FLU-knowledge_vault-008-guardar-en-git]] al módulo y su índice.
+
+## [2026-12-07] ingest | Inicialización de un Vault nuevo
+
+- Añadido [[FLU-knowledge_vault-009-inicializar-vault]] y enlazado desde el módulo, su índice y el flujo de vinculación en el mismo repositorio.
+
+## [2026-12-07] ingest | Cambios de sesión y vista previa
+
+- Añadidos [[ENT-agent_chat-001-linea-base-de-sesion]] y [[FLU-agent_chat-002-cambios-de-sesion]] al índice del chat.
+- Enlazado el flujo de cambios con [[FLU-knowledge_vault-007-aprobar-notas]] y actualizado el mapa de contenido.
+
+## [2026-12-07] ingest | Quitar o cambiar el Vault
+
+- Añadido [[FLU-knowledge_vault-010-quitar-vault]] y enlazado desde el módulo, su índice y los flujos de vinculación.
+
+## [2026-12-08] ingest | Estado y vista previa de notas del Vault
+
+- Actualizados [[FLU-knowledge_vault-006-alimentar]] y [[FLU-knowledge_vault-007-aprobar-notas]] con las claves de estado admitidas y la vista previa.
+
+## [2026-12-08] ingest | Configuración de estados por Vault
+
+- Actualizados [[FLU-knowledge_vault-004-aprobar-reglas]], [[FLU-knowledge_vault-006-alimentar]] y [[FLU-knowledge_vault-007-aprobar-notas]] con la declaración, precedencia y uso del campo y valores del Vault.
+
+## [2026-12-08] ingest | Correcciones de revisión de la especificación 005
+
+- Actualizados [[FLU-knowledge_vault-003-reconocer-estructura]] y [[FLU-knowledge_vault-008-guardar-en-git]] con la selección de reglas y las condiciones de guardado en Git.
+- Actualizado [[FLU-agent_chat-002]] con la frecuencia de refresco y la numeración de las líneas en comparaciones por tramos.

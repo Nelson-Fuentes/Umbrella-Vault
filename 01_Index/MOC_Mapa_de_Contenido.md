@@ -1,7 +1,7 @@
 ---
 id: MOC_Mapa_de_Contenido
 tipo: indice
-actualizado: 2026-12-01
+actualizado: 2026-12-07
 ---
 
 # Mapa de contenido — Módulos y dependencias
@@ -14,6 +14,7 @@ graph TD
     OWN["Sistema propio<br/>(planeado)"]
     IV["MOD-identidad_visual<br/>Isotipo, paleta, tipografía"]
     PC["MOD-project_config<br/>Configuración del proyecto"]
+    KV["MOD-knowledge_vault<br/>Base de conocimiento"]
     AUTH["API pública de autenticación"]
     REST["GitHub REST"]
     SQLITE["Registro local SQLite"]
@@ -29,8 +30,10 @@ graph TD
     PC -->|sesión pública| AUTH
     PC -->|repositorios y configuración compartida| REST
     PC -->|alta del repositorio y asociación| SQLITE
+    KV -->|ruta activa y configuración compartida| PC
     GP -->|consulta de asociaciones| SQLITE
     CHAT -->|turnos y lectura de uso| CLIS
     CHAT -->|historial local| SQLITE
+    CHAT -.->|aprobación de borradores por puerto inyectado| KV
     TERM -->|pestaña interactiva| PTY
 ```
