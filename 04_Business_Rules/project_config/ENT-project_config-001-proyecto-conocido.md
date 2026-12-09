@@ -23,6 +23,6 @@ Al guardar el alta, SQLite registra el repositorio y su asociación opcional con
 
 El selector muestra «sin configurar» cuando la consulta del proyecto confirma que falta su configuración o está incompleta. Una consulta fallida deja el estado desconocido y el selector disponible.
 
-La lista devuelve los títulos guardados localmente. Para registros anteriores que tienen un GitHub Project asociado y carecen de título, la aplicación intenta completarlo en segundo plano una vez por sesión de la aplicación. El título recuperado aparece al volver a listar.
+El nombre con que Umbrella muestra un proyecto es el título del proyecto de GitHub, no el nombre del repositorio de especificaciones, que sigue siendo la identidad interna. Ese título se guarda al agregar el proyecto. La lista devuelve los títulos guardados localmente y, una vez por sesión de la aplicación, refresca en segundo plano tanto los registros anteriores sin título como los ya existentes para reflejar cualquier renombrado en GitHub. Si GitHub no responde, la lista se muestra igual con los datos guardados.
 
 «Quitar de Umbrella» elimina el registro y sus asociaciones en una sola transacción (FR-038). Al quitar el activo, la selección queda vacía y la vista de configuración vuelve a `/projects`. La tarjeta, la barra lateral y «Proyecto activo» comparten el registro actualizado. Si falla la transacción, se conserva el registro y se muestra un error.

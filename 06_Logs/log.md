@@ -159,3 +159,12 @@ Bitácora append-only de operaciones (`ingest`, `query`, `lint`) sobre esta bóv
 ## [2026-12-09] ingest | Finalización y borrado de sesiones del chat
 
 - Actualizado [[FLU-agent_chat-001]] con el aviso de errores en segundo plano y el orden de detención, borrado y reapertura de sesiones en Desktop.
+
+
+## [2026-12-09] ingest | Títulos de proyecto, ubicación y autenticación del Vault y avisos del chat
+
+- Actualizada [[ENT-project_config-001-proyecto-conocido]] con la visualización del título de GitHub, el refresco en segundo plano por sesión y la tolerancia ante fallos de respuesta.
+- Actualizadas [[FLU-knowledge_vault-002-vincular-mismo-repositorio]] y [[FLU-knowledge_vault-009-inicializar-vault]] con la creación y limpieza segura de carpetas en el repositorio de especificaciones y las cuatro opciones de ubicación del Vault.
+- Actualizadas [[FLU-knowledge_vault-001-vincular-submodulo]], [[FLU-knowledge_vault-003-reconocer-estructura]] y [[FLU-knowledge_vault-008-guardar-en-git]] con la autenticación Git por operación mediante token de sesión para repositorios privados.
+- Actualizada [[FLU-agent_chat-001-continuidad]] con las marcas, avisos en la aplicación y notificaciones del sistema en escritorio Linux para respuestas en segundo plano o sin foco.
+- Todas las notas editadas tenían `revisado: false`; no se requirió añadir secciones de propuesta pendiente.

@@ -23,4 +23,6 @@ El historial local se filtra por proyecto. Al continuar con un mismo agente, el 
 
 Las sesiones sin título ni mensajes quedan ocultas en el historial. Al crear una sesión, se purgan las sesiones vacías del mismo proyecto que tienen más de una hora de antigüedad y carecen de un turno activo.
 
-Cuando un turno termina con una respuesta o un error en otra sesión, el historial la marca como no leída y avisa al usuario. Al borrar una sesión activa, Desktop solicita primero detener el agente. Si se borra la sesión abierta, se abre otra sesión o se crea una vacía.
+Cuando otra conversación responde (con respuesta completada, fallida o con error, incluidas las sesiones desacopladas que terminan), la lista lateral la marca con «respuesta nueva» hasta que se abre, la aplicación muestra un aviso con acción para abrirla y se emite una notificación del sistema en escritorio Linux si la ventana no tiene el foco. Esta notificación del sistema también se emite para la conversación abierta cuando la ventana no tiene el foco; en cambio, no se avisa si la conversación abierta termina con la ventana en primer plano.
+
+Al borrar una sesión activa, Desktop solicita primero detener el agente. Si se borra la sesión abierta, se abre otra sesión o se crea una vacía.
